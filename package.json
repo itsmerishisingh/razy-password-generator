@@ -1,0 +1,10 @@
+{
+  "name": "razy-password-generator",
+  "version": "1.0.0",
+  "description": "A local password generator using the Web Crypto API, with entropy-based strength feedback.",
+  "type": "module",
+  "private": true,
+  "scripts": { "test": "node --test", "start": "npx --yes serve ." },
+  "author": "Rishi Singh",
+  "license": "MIT"
+}

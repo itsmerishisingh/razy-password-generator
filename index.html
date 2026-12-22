@@ -1,0 +1,15 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RAZY Password Generator</title><meta name="description" content="Generate strong passwords locally in your browser using the Web Crypto API."><link rel="stylesheet" href="styles.css"></head><body><main>
+<p class="eyebrow">RAZY · Daily Build</p><h1>Password Generator</h1><p class="sub">Strong passwords generated on your device with the Web Crypto API. Nothing is sent anywhere.</p>
+<section class="card"><div class="output" id="output" aria-live="polite"></div>
+<div class="meter"><i id="meter"></i></div><p class="meta"><strong id="strength">—</strong> · <span id="bits">0</span> bits of entropy</p>
+<div class="grid"><div><label for="length">Length: <span id="lengthValue">16</span></label><input id="length" type="range" min="4" max="64" value="16"></div></div>
+<div class="checks">
+<label><input type="checkbox" id="lower" checked> Lowercase a–z</label>
+<label><input type="checkbox" id="upper" checked> Uppercase A–Z</label>
+<label><input type="checkbox" id="digits" checked> Numbers 0–9</label>
+<label><input type="checkbox" id="symbols" checked> Symbols !@#</label>
+<label><input type="checkbox" id="excludeAmbiguous"> Avoid look-alikes (Il1O0)</label>
+</div>
+<div class="row"><button id="generate">Generate new</button><button class="secondary" id="copy">Copy password</button></div>
+<p id="msg" role="status"></p></section>
+</main><script type="module" src="src/app.js"></script></body></html>
